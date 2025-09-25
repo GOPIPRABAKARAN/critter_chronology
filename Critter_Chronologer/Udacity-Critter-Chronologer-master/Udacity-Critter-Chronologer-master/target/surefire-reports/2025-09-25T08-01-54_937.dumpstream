@@ -1,0 +1,5 @@
+# Created at 2025-09-25T08:01:55.511
+Boot Manifest-JAR contains absolute paths in classpath 'E:\Accenture\Critter_Chronologer\Udacity-Critter-Chronologer-master\Udacity-Critter-Chronologer-master\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
